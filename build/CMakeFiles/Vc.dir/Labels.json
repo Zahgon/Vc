@@ -1,0 +1,19 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Prakhar/kaiju-harness/repos_staging/Vc/src/const.cpp"
+		},
+		{
+			"file" : "/Prakhar/kaiju-harness/repos_staging/Vc/src/support_dummy.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"other"
+		],
+		"name" : "Vc"
+	}
+}

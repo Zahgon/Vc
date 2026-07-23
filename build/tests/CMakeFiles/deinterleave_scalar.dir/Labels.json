@@ -1,0 +1,16 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Prakhar/kaiju-harness/repos_staging/Vc/tests/deinterleave.cpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Scalar"
+		],
+		"name" : "deinterleave_scalar"
+	}
+}

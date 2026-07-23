@@ -1,0 +1,189 @@
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__diag_disable_264 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_1cf65/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_1cf65.dir/build.make CMakeFiles/cmTC_1cf65.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_1cf65.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__diag_disable_264  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -diag-disable 264 -o CMakeFiles/cmTC_1cf65.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus: warning: unrecognized gcc debugging option: i
+cc1plus: warning: unrecognized gcc debugging option: g
+cc1plus: warning: unrecognized gcc debugging option: -
+cc1plus: warning: unrecognized gcc debugging option: d
+cc1plus: warning: unrecognized gcc debugging option: i
+cc1plus: warning: unrecognized gcc debugging option: s
+cc1plus: warning: unrecognized gcc debugging option: b
+cc1plus: warning: unrecognized gcc debugging option: l
+cc1plus: warning: unrecognized gcc debugging option: e
+c++: warning: 264: linker input file unused because linking not done
+c++: error: 264: linker input file not found: No such file or directory
+gmake[1]: *** [CMakeFiles/cmTC_1cf65.dir/build.make:78: CMakeFiles/cmTC_1cf65.dir/src.cxx.o] Error 1
+gmake[1]: *** Deleting file 'CMakeFiles/cmTC_1cf65.dir/src.cxx.o'
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_1cf65/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__diag_disable_61 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_fe439/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_fe439.dir/build.make CMakeFiles/cmTC_fe439.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_fe439.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__diag_disable_61  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -diag-disable 61 -o CMakeFiles/cmTC_fe439.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus: warning: unrecognized gcc debugging option: i
+cc1plus: warning: unrecognized gcc debugging option: g
+cc1plus: warning: unrecognized gcc debugging option: -
+cc1plus: warning: unrecognized gcc debugging option: d
+cc1plus: warning: unrecognized gcc debugging option: i
+cc1plus: warning: unrecognized gcc debugging option: s
+cc1plus: warning: unrecognized gcc debugging option: b
+cc1plus: warning: unrecognized gcc debugging option: l
+cc1plus: warning: unrecognized gcc debugging option: e
+c++: warning: 61: linker input file unused because linking not done
+c++: error: 61: linker input file not found: No such file or directory
+gmake[1]: *** [CMakeFiles/cmTC_fe439.dir/build.make:78: CMakeFiles/cmTC_fe439.dir/src.cxx.o] Error 1
+gmake[1]: *** Deleting file 'CMakeFiles/cmTC_fe439.dir/src.cxx.o'
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_fe439/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__mfpmath_sse failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_6b0cf/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_6b0cf.dir/build.make CMakeFiles/cmTC_6b0cf.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_6b0cf.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__mfpmath_sse  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -mfpmath=sse -o CMakeFiles/cmTC_6b0cf.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option ‘-mfpmath=sse’
+gmake[1]: *** [CMakeFiles/cmTC_6b0cf.dir/build.make:78: CMakeFiles/cmTC_6b0cf.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_6b0cf/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__msse2 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_a9c71/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_a9c71.dir/build.make CMakeFiles/cmTC_a9c71.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_a9c71.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__msse2  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -msse2 -o CMakeFiles/cmTC_a9c71.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option ‘-msse2’
+gmake[1]: *** [CMakeFiles/cmTC_a9c71.dir/build.make:78: CMakeFiles/cmTC_a9c71.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_a9c71/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__msse4_1 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2736a/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2736a.dir/build.make CMakeFiles/cmTC_2736a.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2736a.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__msse4_1  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -msse4.1 -o CMakeFiles/cmTC_2736a.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option ‘-msse4.1’
+gmake[1]: *** [CMakeFiles/cmTC_2736a.dir/build.make:78: CMakeFiles/cmTC_2736a.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_2736a/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__mavx failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_42ef6/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_42ef6.dir/build.make CMakeFiles/cmTC_42ef6.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_42ef6.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__mavx  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -mavx -o CMakeFiles/cmTC_42ef6.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option ‘-mavx’
+gmake[1]: *** [CMakeFiles/cmTC_42ef6.dir/build.make:78: CMakeFiles/cmTC_42ef6.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_42ef6/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__arch_AVX failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_d3d6b/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_d3d6b.dir/build.make CMakeFiles/cmTC_d3d6b.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d3d6b.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__arch_AVX  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    /arch:AVX -o CMakeFiles/cmTC_d3d6b.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: warning: /arch:AVX: linker input file unused because linking not done
+c++: error: /arch:AVX: linker input file not found: No such file or directory
+gmake[1]: *** [CMakeFiles/cmTC_d3d6b.dir/build.make:78: CMakeFiles/cmTC_d3d6b.dir/src.cxx.o] Error 1
+gmake[1]: *** Deleting file 'CMakeFiles/cmTC_d3d6b.dir/src.cxx.o'
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_d3d6b/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__march_core_avx2 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_0a554/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_0a554.dir/build.make CMakeFiles/cmTC_0a554.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_0a554.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__march_core_avx2  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -march=core-avx2 -o CMakeFiles/cmTC_0a554.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus: error: unknown value ‘core-avx2’ for ‘-march’
+cc1plus: note: valid arguments are: armv8-a armv8.1-a armv8.2-a armv8.3-a armv8.4-a armv8.5-a armv8.6-a armv8-r native
+gmake[1]: *** [CMakeFiles/cmTC_0a554.dir/build.make:78: CMakeFiles/cmTC_0a554.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_0a554/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__mavx2__mfma__mbmi2 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_02f41/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_02f41.dir/build.make CMakeFiles/cmTC_02f41.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_02f41.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__mavx2__mfma__mbmi2  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    -mavx2 -mfma -mbmi2 -o CMakeFiles/cmTC_02f41.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option ‘-mavx2’
+c++: error: unrecognized command-line option ‘-mfma’
+c++: error: unrecognized command-line option ‘-mbmi2’
+gmake[1]: *** [CMakeFiles/cmTC_02f41.dir/build.make:78: CMakeFiles/cmTC_02f41.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_02f41/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
+Performing C++ SOURCE FILE Test check_cxx_compiler_flag__arch_AVX2 failed with the following output:
+Change Dir: /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_93fd4/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_93fd4.dir/build.make CMakeFiles/cmTC_93fd4.dir/build
+gmake[1]: Entering directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_93fd4.dir/src.cxx.o
+/usr/bin/c++ -Dcheck_cxx_compiler_flag__arch_AVX2  -std=c++14 -W -Wall -Wswitch -Wformat -Wchar-subscripts -Wparentheses -Wmultichar -Wtrigraphs -Wpointer-arith -Wcast-align -Wreturn-type -pedantic -Wshadow -Wundef -Wold-style-cast -ftemplate-depth=128    /arch:AVX2 -o CMakeFiles/cmTC_93fd4.dir/src.cxx.o -c /Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp/src.cxx
+c++: warning: /arch:AVX2: linker input file unused because linking not done
+c++: error: /arch:AVX2: linker input file not found: No such file or directory
+gmake[1]: *** [CMakeFiles/cmTC_93fd4.dir/build.make:78: CMakeFiles/cmTC_93fd4.dir/src.cxx.o] Error 1
+gmake[1]: *** Deleting file 'CMakeFiles/cmTC_93fd4.dir/src.cxx.o'
+gmake[1]: Leaving directory '/Prakhar/kaiju-harness/repos_staging/Vc/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_93fd4/fast] Error 2
+
+
+Source file was:
+#include <cstdio>
+      int main() { return 0; }
